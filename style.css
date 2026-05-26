@@ -1,0 +1,708 @@
+/* --- Reset & Variables --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --bg-dark: #1e2229;
+    --gold: #d4af37;
+    --gold-hover: #bfa030;
+    --text-light: #f5f5f5;
+    --text-muted: #a0a5b0;
+    --font-sans: 'Montserrat', sans-serif;
+    --font-serif: 'Playfair Display', serif;
+}
+
+body {
+    font-family: var(--font-sans);
+    background-color: var(--bg-dark);
+    color: var(--text-light);
+    overflow-x: hidden;
+    scroll-behavior: smooth;
+}
+
+/* --- Navigation Header --- */
+header {
+    background-color: rgba(30, 34, 41, 0.95);
+    border-bottom: 1px solid rgba(212, 175, 55, 0.2);
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 1000;
+}
+
+.nav-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 20px;
+}
+
+nav a {
+    color: var(--text-muted);
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 1.5px;
+    margin: 0 15px;
+    transition: color 0.3s ease;
+}
+
+nav a:hover, nav a.active {
+    color: var(--gold);
+}
+
+.order-nav-btn {
+    border: 1px solid var(--gold);
+    padding: 8px 16px;
+    border-radius: 4px;
+}
+
+.order-nav-btn:hover {
+    background-color: var(--gold);
+    color: var(--bg-dark) !important;
+}
+
+/* --- Custom Header Logo Styling --- */
+.logo {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.nav-logo-img {
+    height: 50px;       /* Constrains the height so it fits the nav bar perfectly */
+    width: auto;        /* Keeps the perfect 1:1 circle aspect ratio */
+    object-fit: contain;
+    border-radius: 50%; /* Ensures a perfectly clean round edge presentation */
+    transition: transform 0.3s ease;
+}
+
+.nav-logo-img:hover {
+    transform: scale(1.05);
+}
+
+/* --- Hero Section (The Main Background Image) --- */
+.hero {
+    height: 90vh;
+    background: linear-gradient(rgba(30, 34, 41, 0.65), rgba(30, 34, 41, 0.85)), url('image_523e61.jpg');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 0 20px;
+    margin-top: 70px; /* Offset for fixed navbar */
+}
+
+.hero-content h1 {
+    font-family: var(--font-serif);
+    font-size: 3.5rem;
+    font-weight: 400;
+    letter-spacing: 2px;
+    line-height: 1.2;
+    margin-bottom: 20px;
+    text-shadow: 2px 2px 8px rgba(0,0,0,0.7);
+}
+
+.gold-text {
+    color: var(--gold);
+    font-weight: 600;
+}
+
+.subtitle {
+    font-size: 1.1rem;
+    color: var(--text-light);
+    margin-bottom: 40px;
+    letter-spacing: 1px;
+}
+
+/* --- Buttons --- */
+.hero-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.btn {
+    padding: 14px 30px;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    text-decoration: none;
+    border-radius: 30px;
+    transition: all 0.3s ease;
+}
+
+.btn-outline {
+    color: var(--gold);
+    border: 1.5px solid var(--gold);
+    background: rgba(0, 0, 0, 0.2);
+}
+
+.btn-outline:hover {
+    background: var(--gold);
+    color: var(--bg-dark);
+}
+
+.btn-solid {
+    background-color: #2a2e37;
+    color: var(--text-light);
+    border: 1.5px solid #2a2e37;
+}
+
+.btn-solid:hover {
+    background-color: var(--gold);
+    border-color: var(--gold);
+    color: var(--bg-dark);
+}
+
+/* --- Complete Menu Section Styling --- */
+.menu-section {
+    background-color: #1a1d24;
+    padding: 80px 20px;
+    border-top: 1px solid rgba(212, 175, 55, 0.1);
+}
+
+.menu-container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.section-title {
+    font-family: var(--font-serif);
+    color: var(--gold);
+    font-size: 3rem;
+    text-align: center;
+    margin-bottom: 60px;
+    letter-spacing: 2px;
+}
+
+.menu-category {
+    margin-bottom: 60px;
+}
+
+.category-title {
+    font-family: var(--font-serif);
+    color: var(--text-light);
+    font-size: 1.8rem;
+    margin-bottom: 25px;
+    position: relative;
+    padding-bottom: 10px;
+    border-bottom: 1px solid rgba(212, 175, 55, 0.2);
+}
+
+/* Displays items dynamically in responsive structural grids */
+.items-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+    gap: 25px;
+}
+
+/* --- Perfect Menu Image and Text Alignment (3D Flipping) --- */
+.flip-card {
+    background-color: transparent;
+    width: 100%;
+    height: 290px; /* Locked uniform frame height to keep grid lines mathematically straight */
+    perspective: 1000px;
+    cursor: pointer;
+}
+
+.flip-card-inner {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    transition: transform 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+    transform-style: preserve-3d;
+}
+
+/* Hover trigger for Desktops / Laptops */
+@media (hover: hover) {
+    .flip-card:hover .flip-card-inner {
+        transform: rotateY(180deg);
+    }
+}
+
+/* Touch class trigger for Mobile Devices */
+.flip-card.flipped .flip-card-inner {
+    transform: rotateY(180deg);
+}
+
+/* Front & Back Sides base structure */
+.flip-card-front, .flip-card-back {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    -webkit-backface-visibility: hidden;
+    backface-visibility: hidden;
+    border-radius: 8px;
+    border: 1px solid rgba(212, 175, 55, 0.1);
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+}
+
+/* CARD FRONT: Perfectly sizes image on top, text details on bottom */
+.flip-card-front {
+    background-color: #232730;
+    color: white;
+    justify-content: flex-start;
+    overflow: hidden;
+    padding: 0; /* Cleared out padding so the image fills the card to the borders */
+}
+
+/* Image containment rules to guarantee zero stretching */
+.card-image-wrapper {
+    width: 100%;
+    height: 210px; /* Locked picture container grid height */
+    overflow: hidden;
+}
+
+.item-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+
+/* TEXT AREA: Aligns name and price neatly underneath the image component */
+.card-info-wrapper {
+    width: 100%;
+    height: 80px; /* Fixed height tracking container */
+    padding: 15px;
+    display: flex;
+    flex-direction: row;            /* Side-by-side structural alignment */
+    justify-content: space-between; /* Locks name to far-left, price to far-right */
+    align-items: center;            /* Perfectly centers text vertically */
+    box-sizing: border-box;
+}
+
+.flip-card-front h3 {
+    font-size: 15px;
+    font-weight: 600;
+    color: var(--text-light);
+    font-family: var(--font-sans);
+    margin: 0 10px 0 0;
+    text-align: left;
+    line-height: 1.3;
+}
+
+.flip-card-front .price {
+    color: var(--gold);
+    font-weight: 600;
+    font-size: 15px;
+    text-align: right;
+    white-space: nowrap; /* Forces currency text to stay pinned safely on one line */
+}
+
+/* CARD BACK: Premium hidden details view */
+.flip-card-back {
+    background-color: #121418;
+    color: #e2e8f0;
+    transform: rotateY(180deg);
+    border: 1px solid rgba(212, 175, 55, 0.3);
+    padding: 20px;
+    justify-content: center;
+    align-items: center;
+}
+
+.flip-card-back h3 {
+    color: var(--gold);
+    font-size: 1.1rem;
+    font-family: var(--font-serif);
+    margin-bottom: 10px;
+    letter-spacing: 0.5px;
+}
+
+.flip-card-back .desc {
+    font-size: 13px;
+    line-height: 1.5;
+    color: #a0aec0;
+    text-align: center;
+    margin: 0;
+}
+
+.tap-hint {
+    display: none;
+    font-size: 10px;
+    color: rgba(212, 175, 55, 0.4);
+    text-transform: uppercase;
+    margin-top: 12px;
+    letter-spacing: 1px;
+}
+
+/* --- About Section (Mission & Vision) --- */
+.about-section {
+    background-color: #121418; 
+    padding: 80px 20px;
+    border-top: 1px solid rgba(212, 175, 55, 0.1);
+}
+
+.about-container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.about-boxes {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    margin-top: 20px;
+}
+
+.info-card {
+    background-color: #1a1d24;
+    padding: 40px 30px;
+    border-radius: 8px;
+    border: 1px solid rgba(212, 175, 55, 0.1);
+    text-align: center;
+    transition: transform 0.3s ease, border-color 0.3s ease;
+}
+
+.info-card:hover {
+    transform: translateY(-5px);
+    border-color: rgba(212, 175, 55, 0.4);
+}
+
+.card-icon {
+    margin-bottom: 20px;
+    display: flex;
+    justify-content: center;
+}
+
+.info-card h3 {
+    font-family: var(--font-serif);
+    color: var(--gold);
+    font-size: 1.8rem;
+    margin-bottom: 15px;
+    letter-spacing: 1px;
+}
+
+.info-card p {
+    color: var(--text-muted);
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+/* --- Reviews Section Styles --- */
+.reviews-section {
+    background-color: #1a1d24;
+    padding: 80px 20px;
+    border-top: 1px solid rgba(212, 175, 55, 0.1);
+}
+
+.reviews-container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.reviews-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 25px;
+    margin-top: 20px;
+}
+
+.review-card {
+    background-color: #232730;
+    padding: 30px;
+    border-radius: 6px;
+    border: 1px solid rgba(212, 175, 55, 0.05);
+    transition: all 0.3s ease;
+    animation: fadeInReview 0.5s ease-out;
+}
+
+.review-card:hover {
+    border: 1px solid rgba(212, 175, 55, 0.3);
+    transform: translateY(-3px);
+}
+
+.review-text {
+    font-style: italic;
+    color: var(--text-light);
+    font-size: 14px;
+    line-height: 1.6;
+    margin-bottom: 15px;
+}
+
+.review-author {
+    color: var(--gold);
+    font-size: 13px;
+    font-weight: 600;
+    text-align: right;
+}
+
+/* --- Review Input Overlay Modal --- */
+.review-modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.8);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 2000;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.3s ease;
+}
+
+.review-modal-overlay.active {
+    opacity: 1;
+    pointer-events: auto;
+}
+
+.review-modal-box {
+    background-color: #1e2229;
+    padding: 40px;
+    border-radius: 8px;
+    width: 100%;
+    max-width: 500px;
+    border: 1px solid var(--gold);
+    position: relative;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+}
+
+.close-modal-btn {
+    position: absolute;
+    top: 15px;
+    right: 20px;
+    font-size: 28px;
+    color: var(--text-muted);
+    cursor: pointer;
+    transition: color 0.2s;
+}
+
+.close-modal-btn:hover {
+    color: var(--gold);
+}
+
+.review-modal-box h3 {
+    font-family: var(--font-serif);
+    color: var(--gold);
+    margin-bottom: 25px;
+    font-size: 1.5rem;
+}
+
+#reviewForm {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+#reviewForm input, #reviewForm textarea {
+    background-color: #121418;
+    border: 1px solid rgba(212, 175, 55, 0.2);
+    padding: 12px 15px;
+    border-radius: 4px;
+    color: var(--text-light);
+    font-family: var(--font-sans);
+    font-size: 14px;
+}
+
+#reviewForm input:focus, #reviewForm textarea:focus {
+    outline: none;
+    border-color: var(--gold);
+}
+
+#reviewForm button {
+    align-self: flex-start;
+    padding: 12px 25px;
+    cursor: pointer;
+}
+
+/* --- Star Ratings Styling --- */
+.review-stars {
+    color: var(--gold);
+    font-size: 18px;
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+    text-align: left;
+}
+
+.star-rating-input {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    background-color: #121418;
+    padding: 12px 15px;
+    border-radius: 4px;
+    border: 1px solid rgba(212, 175, 55, 0.2);
+}
+
+.star-label {
+    font-size: 13px;
+    color: var(--text-muted);
+    font-weight: 600;
+    letter-spacing: 0.5px;
+}
+
+.stars-selectors {
+    display: flex;
+    gap: 8px;
+}
+
+.input-star {
+    font-size: 20px;
+    color: #333945; 
+    cursor: pointer;
+    transition: transform 0.1s ease, color 0.2s ease;
+}
+
+.input-star:hover {
+    transform: scale(1.2);
+}
+
+.input-star.selected {
+    color: var(--gold); 
+}
+
+/* --- Find Us / Location Section Styles --- */
+.find-us-section {
+    background-color: #121418; 
+    padding: 80px 20px;
+    border-top: 1px solid rgba(212, 175, 55, 0.1);
+}
+
+.find-us-container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.location-grid {
+    display: grid;
+    grid-template-columns: 1fr 1.2fr;
+    gap: 40px;
+    align-items: center;
+    margin-top: 20px;
+}
+
+.location-info-card {
+    background-color: #1a1d24;
+    padding: 45px 35px;
+    border-radius: 8px;
+    border: 1px solid rgba(212, 175, 55, 0.1);
+}
+
+.location-info-card h3 {
+    font-family: var(--font-serif);
+    color: var(--gold);
+    font-size: 2rem;
+    margin-bottom: 25px;
+    letter-spacing: 1px;
+}
+
+.location-info-card p {
+    color: var(--text-muted);
+    font-size: 15px;
+    line-height: 1.8;
+    margin-bottom: 20px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.location-info-card p i {
+    color: var(--gold);
+    font-size: 18px;
+    width: 20px;
+}
+
+.map-redirect-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 15px;
+    font-size: 12px;
+}
+
+.map-wrapper {
+    height: 380px;
+    border-radius: 8px;
+    overflow: hidden;
+    border: 1px solid rgba(212, 175, 55, 0.2);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.4);
+}
+
+/* --- Footer --- */
+footer {
+    background-color: #121418;
+    padding: 40px 20px;
+    text-align: center;
+    border-top: 1px solid rgba(212, 175, 55, 0.05);
+}
+
+.footer-links {
+    margin-bottom: 20px;
+    font-size: 12px;
+    color: var(--text-muted);
+    letter-spacing: 1px;
+}
+
+.footer-links a {
+    color: var(--text-muted);
+    text-decoration: none;
+    margin: 0 8px;
+}
+
+.footer-socials {
+    margin-bottom: 20px;
+}
+
+.footer-socials a {
+    color: var(--gold);
+    font-size: 18px;
+    margin: 0 12px;
+    transition: transform 0.3s ease;
+    display: inline-block;
+}
+
+.footer-socials a:hover {
+    transform: translateY(-3px);
+}
+
+.copyright {
+    font-size: 11px;
+    color: #555961;
+}
+
+/* --- Animations --- */
+@keyframes fadeInReview {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* --- Responsive Adjustments for Tablets/Mobile --- */
+@media (max-width: 768px) {
+    .hero-content h1 {
+        font-size: 2.3rem;
+    }
+    .nav-container {
+        flex-direction: column;
+        gap: 10px;
+    }
+    .hero {
+        margin-top: 110px;
+    }
+    .about-boxes, .location-grid {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+    .map-wrapper {
+        height: 300px;
+    }
+    .flip-card {
+        height: 270px; /* Adapts height dynamically for smartphone displays */
+    }
+    .tap-hint {
+        display: block; /* Guides mobile users to tap to see details */
+    }
+}

@@ -1,0 +1,822 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ceramia Commons | Crafted Coffee & Modern Design</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600&family=Playfair+Display:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        /* Failover engine: Ensures if a Pinterest link breaks, a beautiful background takes over */
+        .item-img {
+            background-color: #1e1e1e;
+            background-size: cover;
+            background-position: center;
+            min-height: 200px;
+        }
+        /* PERFECT HOME PAGE BACKGROUND CONFIGURATION */
+    .hero {
+        background: linear-gradient(rgba(0, 0, 0, 0.65), rgba(0, 0, 0, 0.65)), 
+                    url('hero-bg.jpg') no-repeat center center/cover;
+        background-color: #121212; /* Premium dark fallback color */
+    }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="nav-container">
+            <nav class="left-nav">
+                <a href="#home" class="active">HOME</a>
+                <a href="#about">ABOUT</a>
+                <a href="#menu">MENU</a>
+            </nav>
+            <div class="logo">
+    <a href="#home">
+        <img src="coffee.png" alt="Ceramia Commons Logo" class="nav-logo-img">
+    </a>
+</div>
+            <nav class="right-nav">
+                <a href="#find-us">FIND US</a>
+                <a href="#reviews-section" class="order-nav-btn" id="open-review-btn">REVIEWS</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <h1>WELCOME TO THE HEART <br><span class="gold-text">OF THE COMMUNITY</span></h1>
+            <p class="subtitle">Ceramia Commons: Where Crafted Coffee Meets Modern Design.</p>
+            <div class="hero-buttons">
+                <a href="#menu" class="btn btn-outline">VIEW MENU</a>
+                <button class="btn btn-solid" id="hero-review-btn" style="cursor: pointer;">WRITE A REVIEW</button>
+            </div>
+        </div>
+    </section>
+
+    <section class="about-section" id="about">
+        <div class="about-container">
+            <h2 class="section-title">About Us</h2>
+            <div class="about-boxes">
+                <div class="info-card">
+                    <div class="card-icon">
+                        <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#d4af37" stroke-width="1.5">
+                            <circle cx="12" cy="12" r="10"/>
+                            <circle cx="12" cy="12" r="6"/>
+                            <circle cx="12" cy="12" r="2"/>
+                        </svg>
+                    </div>
+                    <h3>Our Mission</h3>
+                    <p>To serve quality beverages and pastries while providing excellent customer service and a relaxing atmosphere for our customers and achieve high profit margins and sustainable sales growth.</p>
+                </div>
+                <div class="info-card">
+                    <div class="card-icon">
+                        <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#d4af37" stroke-width="1.5">
+                            <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/>
+                            <circle cx="12" cy="12" r="3"/>
+                        </svg>
+                    </div>
+                    <h3>Our Vision</h3>
+                    <p>To become one of the most popular and trusted coffee shops in Las Piñas City known for quality Coffee and Baked goods, friendly service, and a comfortable ambiance.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="menu-section" id="menu">
+        <div class="menu-container">
+            <h2 class="section-title">Our Menu</h2>
+            
+            <div class="menu-category">
+                <h3 class="category-title">Hot Coffee</h3>
+                <div class="items-grid">
+                    <div class="flip-card">
+                        <div class="flip-card-inner">
+                            <div class="flip-card-front">
+                                <img src="https://i.pinimg.com/1200x/45/a8/f1/45a8f1ef20c0516c2712a154912e3ff3.jpg" onerror="this.src='https://images.unsplash.com/photo-1510705315447-b69c228d4f5d?auto=format&fit=crop&w=400&h=300&q=80'" alt="Espresso" class="item-img">
+                                <h3>Espresso</h3><p class="price">₱79</p>
+                            </div>
+                            <div class="flip-card-back">
+                                <h3>Espresso</h3>
+                                <p class="desc">A concentrated, bold shot of pure coffee excellence, extracted perfectly under pressure for a rich crema coating.</p>
+                                <span class="tap-hint">Tap to flip back</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="flip-card">
+                        <div class="flip-card-inner">
+                            <div class="flip-card-front">
+                                <img src="https://i.pinimg.com/1200x/4e/3d/c8/4e3dc8baad6fcfe6c8e08f8d32a1ae43.jpg" onerror="this.src='https://images.unsplash.com/photo-1551046713-2d0834316d75?auto=format&fit=crop&w=400&h=300&q=80'" alt="Americano" class="item-img">
+                                <h3>Americano</h3><p class="price">₱89</p>
+                            </div>
+                            <div class="flip-card-back">
+                                <h3>Americano</h3>
+                                <p class="desc">Our rich signature espresso shots diluted with hot water, delivering a clean, full-bodied coffee flavor profile.</p>
+                                <span class="tap-hint">Tap to flip back</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="flip-card">
+                        <div class="flip-card-inner">
+                            <div class="flip-card-front">
+                                <img src="https://i.pinimg.com/736x/4d/e4/0c/4de40c8bbd7ca5c9a76587faf386d444.jpg" onerror="this.src='https://images.unsplash.com/photo-1534778101976-62847782c213?auto=format&fit=crop&w=400&h=300&q=80'" alt="Cappuccino" class="item-img">
+                                <h3>Cappuccino</h3><p class="price">₱109</p>
+                            </div>
+                            <div class="flip-card-back">
+                                <h3>Cappuccino</h3>
+                                <p class="desc">Perfectly balanced layers of rich espresso, silky steamed milk, and a thick, velvety layer of aerated milk foam.</p>
+                                <span class="tap-hint">Tap to flip back</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="flip-card">
+                        <div class="flip-card-inner">
+                            <div class="flip-card-front">
+                                <img src="https://i.pinimg.com/1200x/f8/56/d2/f856d2d30045e34f7a3d7438d81c5141.jpg" onerror="this.src='https://images.unsplash.com/photo-1570968915860-54d5c301fc9f?auto=format&fit=crop&w=400&h=300&q=80'" alt="Latte" class="item-img">
+                                <h3>Latte</h3><p class="price">₱109</p>
+                            </div>
+                            <div class="flip-card-back">
+                                <h3>Latte</h3>
+                                <p class="desc">A smooth combination of full-bodied espresso and generous creamy steamed milk, lightly touched with foam.</p>
+                                <span class="tap-hint">Tap to flip back</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="flip-card">
+                        <div class="flip-card-inner">
+                            <div class="flip-card-front">
+                                <img src="https://ph.pinterest.com/pin/418694096623698180/" onerror="this.src='https://images.unsplash.com/photo-1578314675249-a6910f80cc4e?auto=format&fit=crop&w=400&h=300&q=80'" alt="Mocha" class="item-img">
+                                <h3>Mocha</h3><p class="price">₱109</p>
+                            </div>
+                            <div class="flip-card-back">
+                                <h3>Mocha</h3>
+                                <p class="desc">An indulgent blend of premium dark chocolate syrup, bold espresso, and steamed milk, finished with a velvet touch.</p>
+                                <span class="tap-hint">Tap to flip back</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="menu-category">
+                <h3 class="category-title">Iced Coffee</h3>
+                <div class="items-grid">
+                    <div class="flip-card">
+                        <div class="flip-card-inner">
+                            <div class="flip-card-front">
+                                <img src="https://ph.pinterest.com/pin/5136987067963489/" onerror="this.src='https://images.unsplash.com/photo-1517701604599-bb29b565090c?auto=format&fit=crop&w=400&h=300&q=80'" alt="Iced Americano" class="item-img">
+                                <h3>Iced Americano</h3><p class="price">₱99</p>
+                            </div>
+                            <div class="flip-card-back">
+                                <h3>Iced Americano</h3>
+                                <p class="desc">Chilled water poured over our rich, premium espresso shots and served over ice for a crisp, refreshing pick-me-up.</p>
+                                <span class="tap-hint">Tap to flip back</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="flip-card">
+                        <div class="flip-card-inner">
+                            <div class="flip-card-front">
+                                <img src="https://i.pinimg.com/736x/e4/26/93/e426933d47a949bc53ec5d33e103da4b.jpg" onerror="this.src='https://images.unsplash.com/photo-1553909489-cd47e0907980?auto=format&fit=crop&w=400&h=300&q=80'" alt="Iced Latte" class="item-img">
+                                <h3>Iced Latte</h3><p class="price">₱109</p>
+                            </div>
+                            <div class="flip-card-back">
+                                <h3>Iced Latte</h3>
+                                <p class="desc">Smooth espresso shots poured over fresh, chilled milk and ice blocks for an elegant, refreshing, and milky coffee balance.</p>
+                                <span class="tap-hint">Tap to flip back</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="flip-card">
+                        <div class="flip-card-inner">
+                            <div class="flip-card-front">
+                                <img src="https://i.pinimg.com/736x/49/d1/e3/49d1e39a00e17186e51fc34b1db3edf4.jpg" onerror="this.src='https://images.unsplash.com/photo-1620360289123-f38b4d1c9ba6?auto=format&fit=crop&w=400&h=300&q=80'" alt="Iced Mocha" class="item-img">
+                                <h3>Iced Mocha</h3><p class="price">₱129</p>
+                            </div>
+                            <div class="flip-card-back">
+                                <h3>Iced Mocha</h3>
+                                <p class="desc">Rich, gourmet dark chocolate sauce combined with bold espresso, sweet milk, and served cold over ice standard.</p>
+                                <span class="tap-hint">Tap to flip back</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="flip-card">
+                        <div class="flip-card-inner">
+                            <div class="flip-card-front">
+                                <img src="https://ph.pinterest.com/pin/795659459207401483/" onerror="this.src='https://images.unsplash.com/photo-1572490122747-3968b75cc699?auto=format&fit=crop&w=400&h=300&q=80'" alt="Hazelnut Latte" class="item-img">
+                                <h3>Hazelnut Latte</h3><p class="price">₱129</p>
+                            </div>
+                            <div class="flip-card-back">
+                                <h3>Hazelnut Latte</h3>
+                                <p class="desc">A sweet, nut-forward favorite fusing premium sweet hazelnut syrup with espresso, cold milk, and crushed ice.</p>
+                                <span class="tap-hint">Tap to flip back</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="flip-card">
+                        <div class="flip-card-inner">
+                            <div class="flip-card-front">
+                                <img src="https://i.pinimg.com/736x/29/70/47/2970470bf60023581f0c3a2b176d2780.jpg" onerror="this.src='https://images.unsplash.com/photo-1485808191679-5f86510681a2?auto=format&fit=crop&w=400&h=300&q=80'" alt="Caramel Macchiato" class="item-img">
+                                <h3>Caramel Macchiato</h3><p class="price">₱129</p>
+                            </div>
+                            <div class="flip-card-back">
+                                <h3>Caramel Macchiato</h3>
+                                <p class="desc">Chilled milk marked with rich espresso, layered beautifully with sweet vanilla syrup and real golden caramel drizzle.</p>
+                                <span class="tap-hint">Tap to flip back</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="flip-card">
+                        <div class="flip-card-inner">
+                            <div class="flip-card-front">
+                                <img src="https://i.pinimg.com/1200x/45/9a/fb/459afbc3f9000c8001ab06e67549b924.jpg" onerror="this.src='https://images.unsplash.com/photo-1536256263959-770b48d82b0a?auto=format&fit=crop&w=400&h=300&q=80'" alt="Iced Matcha Latte" class="item-img">
+                                <h3>Iced Matcha Latte</h3><p class="price">₱129</p>
+                            </div>
+                            <div class="flip-card-back">
+                                <h3>Iced Matcha Latte</h3>
+                                <p class="desc">Pure Japanese stone-ground Uji matcha whisked smoothly and poured over cold, creamy sweet milk and ice blocks.</p>
+                                <span class="tap-hint">Tap to flip back</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="menu-category">
+                <h3 class="category-title">Frappe</h3>
+                <div class="items-grid">
+                    <div class="flip-card">
+                        <div class="flip-card-inner">
+                            <div class="flip-card-front">
+                                <img src="https://i.pinimg.com/1200x/81/8e/b3/818eb39b1c7584146a86f560b300d820.jpg" onerror="this.src='https://images.unsplash.com/photo-1472555794301-77353b152fb7?auto=format&fit=crop&w=400&h=300&q=80'" alt="Classic Vanilla" class="item-img">
+                                <h3>Classic Vanilla</h3><p class="price">₱139</p>
+                            </div>
+                            <div class="flip-card-back">
+                                <h3>Classic Vanilla</h3>
+                                <p class="desc">A velvety ice-blended treat made with aromatic Madagascar vanilla beans, fresh milk, and rich whipped cream.</p>
+                                <span class="tap-hint">Tap to flip back</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="flip-card">
+                        <div class="flip-card-inner">
+                            <div class="flip-card-front">
+                                <img src="https://i.pinimg.com/1200x/1d/6c/a8/1d6ca869f0f30c389a1a1018714bb2ad.jpg" onerror="this.src='https://images.unsplash.com/photo-1579954115545-a95591f28bfc?auto=format&fit=crop&w=400&h=300&q=80'" alt="Chocolate Fudge" class="item-img">
+                                <h3>Chocolate Fudge</h3><p class="price">₱139</p>
+                            </div>
+                            <div class="flip-card-back">
+                                <h3>Chocolate Fudge</h3>
+                                <p class="desc">A chocolate lover's absolute dream. Decadent premium cocoa fudge blended smooth with milk, ice, and whipped topping.</p>
+                                <span class="tap-hint">Tap to flip back</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="flip-card">
+                        <div class="flip-card-inner">
+                            <div class="flip-card-front">
+                                <img src="https://i.pinimg.com/736x/13/13/80/13138021b2ead71d08e7f4caab775db4.jpg" onerror="this.src='https://images.unsplash.com/photo-1461023058043-033481443816?auto=format&fit=crop&w=400&h=300&q=80'" alt="Strawberry Dream" class="item-img">
+                                <h3>Strawberry Dream</h3><p class="price">₱149</p>
+                            </div>
+                            <div class="flip-card-back">
+                                <h3>Strawberry Dream</h3>
+                                <p class="desc">Sweet, tart strawberry fruit purée blended together with a rich ice-cream base base and vanilla swirl clouds.</p>
+                                <span class="tap-hint">Tap to flip back</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="flip-card">
+                        <div class="flip-card-inner">
+                            <div class="flip-card-front">
+                                <img src="https://i.pinimg.com/736x/fb/f8/72/fbf872ea05c2607461dab9fe40a6736a.jpg" onerror="this.src='https://images.unsplash.com/photo-1515823064-d6e0c04616a7?auto=format&fit=crop&w=400&h=300&q=80'" alt="Matcha Green Tea" class="item-img">
+                                <h3>Matcha Green Tea</h3><p class="price">₱149</p>
+                            </div>
+                            <div class="flip-card-back">
+                                <h3>Matcha Green Tea</h3>
+                                <p class="desc">Premium earth-toned green tea matcha powder blended thick with ice cream milk base, topped with vanilla foam cream.</p>
+                                <span class="tap-hint">Tap to flip back</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="flip-card">
+                        <div class="flip-card-inner">
+                            <div class="flip-card-front">
+                                <img src="https://i.pinimg.com/1200x/03/89/b6/0389b673fb099d420406d892c3815c87.jpg" onerror="this.src='https://images.unsplash.com/photo-1638251739438-4b1304ff446c?auto=format&fit=crop&w=400&h=300&q=80'" alt="Mint Chocolate Chip" class="item-img">
+                                <h3>Mint Chocolate Chip</h3><p class="price">₱149</p>
+                            </div>
+                            <div class="flip-card-back">
+                                <h3>Mint Chocolate Chip</h3>
+                                <p class="desc">Cool, refreshing mint syrup blended with artisanal dark chocolate flakes for a crisp texture and wonderful contrast.</p>
+                                <span class="tap-hint">Tap to flip back</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="menu-category">
+                <h3 class="category-title">Tea</h3>
+                <div class="items-grid">
+                    <div class="flip-card">
+                        <div class="flip-card-inner">
+                            <div class="flip-card-front">
+                                <img src="https://i.pinimg.com/736x/c0/3b/d1/c03bd159756dc48babac8ac73dabe696.jpg" onerror="this.src='https://images.unsplash.com/photo-1627435601361-ec25f5b1d0e5?auto=format&fit=crop&w=400&h=300&q=80'" alt="Green Tea" class="item-img">
+                                <h3>Green Tea</h3><p class="price">₱69</p>
+                            </div>
+                            <div class="flip-card-back">
+                                <h3>Green Tea</h3>
+                                <p class="desc">Steeped high-grade organic green tea leaves providing a highly clean, antioxidant-rich, earthy warm experience.</p>
+                                <span class="tap-hint">Tap to flip back</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="flip-card">
+                        <div class="flip-card-inner">
+                            <div class="flip-card-front">
+                                <img src="https://i.pinimg.com/736x/6b/6d/32/6b6d329059bc51630ae7a352336c136b.jpg" onerror="this.src='https://images.unsplash.com/photo-1595981267035-7b04ca84a82d?auto=format&fit=crop&w=400&h=300&q=80'" alt="Chamomile Tea" class="item-img">
+                                <h3>Chamomile Tea</h3><p class="price">₱69</p>
+                            </div>
+                            <div class="flip-card-back">
+                                <h3>Chamomile Tea</h3>
+                                <p class="desc">Naturally caffeine-free herbal infusion made from golden chamomile blossoms, perfect for absolute relaxation.</p>
+                                <span class="tap-hint">Tap to flip back</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="menu-category">
+                <h3 class="category-title">Refresher</h3>
+                <div class="items-grid">
+                    <div class="flip-card">
+                        <div class="flip-card-inner">
+                            <div class="flip-card-front">
+                                <img src="https://i.pinimg.com/736x/ff/02/5b/ff025bc01db3a954679604c06cd73b00.jpg" onerror="this.src='https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?auto=format&fit=crop&w=400&h=300&q=80'" alt="Fresh Lemonade" class="item-img">
+                                <h3>Fresh Lemonade</h3><p class="price">₱59</p>
+                            </div>
+                            <div class="flip-card-back">
+                                <h3>Fresh Lemonade</h3>
+                                <p class="desc">Real squeezed lemons sweetened with simple syrup cane juice, mixed with pure filtered ice water for instant citrus zest.</p>
+                                <span class="tap-hint">Tap to flip back</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="flip-card">
+                        <div class="flip-card-inner">
+                            <div class="flip-card-front">
+                                <img src="https://i.pinimg.com/1200x/0d/62/ac/0d62accb20031441ddc8df487f79cd05.jpg" onerror="this.src='https://images.unsplash.com/photo-1497534446932-c925b458314e?auto=format&fit=crop&w=400&h=300&q=80'" alt="Iced Tea" class="item-img">
+                                <h3>Iced Tea</h3><p class="price">₱59</p>
+                            </div>
+                            <div class="flip-card-back">
+                                <h3>Iced Tea</h3>
+                                <p class="desc">House-brewed robust black tea leaves mixed with a touch of sweet citrus juice, served cold over ice frames.</p>
+                                <span class="tap-hint">Tap to flip back</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="flip-card">
+                        <div class="flip-card-inner">
+                            <div class="flip-card-front">
+                                <img src="https://i.pinimg.com/736x/22/fd/dc/22fddc9853eafaa3686ce4d65f1a4c09.jpg" onerror="this.src='https://images.unsplash.com/photo-1621506289937-a8e4df240d0b?auto=format&fit=crop&w=400&h=300&q=80'" alt="Fresh Juice" class="item-img">
+                                <h3>Fresh Juice</h3><p class="price">₱79</p>
+                            </div>
+                            <div class="flip-card-back">
+                                <h3>Fresh Juice</h3>
+                                <p class="desc">Seasonal, cold-pressed local fruits processed daily with zero additives, serving pure healthy energy in every drop.</p>
+                                <span class="tap-hint">Tap to flip back</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="menu-category">
+                <h3 class="category-title">Seasonal Specials</h3>
+                <div class="items-grid">
+                    <div class="flip-card">
+                        <div class="flip-card-inner">
+                            <div class="flip-card-front">
+                                <img src="https://i.pinimg.com/736x/45/0e/76/450e76ce147e815d237fc802fb696e99.jpg" onerror="this.src='https://images.unsplash.com/photo-1546173159-315724a31696?auto=format&fit=crop&w=400&h=300&q=80'" alt="Tropical Mango" class="item-img">
+                                <h3>Tropical Mango</h3><p class="price">₱119</p>
+                            </div>
+                            <div class="flip-card-back">
+                                <h3>Tropical Mango</h3>
+                                <p class="desc">A sun-kissed iced beverage blending sweet yellow Philippine mangoes with a refreshing coconut-cream base notes.</p>
+                                <span class="tap-hint">Tap to flip back</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="flip-card">
+                        <div class="flip-card-inner">
+                            <div class="flip-card-front">
+                                <img src="https://i.pinimg.com/736x/b3/38/6a/b3386ad9dc21e5078a265d3c1d869e9d.jpg" onerror="this.src='https://images.unsplash.com/photo-1534353436294-0dbd4bdac845?auto=format&fit=crop&w=400&h=300&q=80'" alt="Blueberry Bliss" class="item-img">
+                                <h3>Blueberry Bliss</h3><p class="price">₱129</p>
+                            </div>
+                            <div class="flip-card-back">
+                                <h3>Blueberry Bliss</h3>
+                                <p class="desc">An antioxidant rich sparkling refresher crafted with real stewed blueberries, fresh mint, and fizzy tonic water.</p>
+                                <span class="tap-hint">Tap to flip back</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="flip-card">
+                        <div class="flip-card-inner">
+                            <div class="flip-card-front">
+                                <img src="https://i.pinimg.com/1200x/c2/17/2d/c2172de3c1687fd849e0d7bcc0cb7626.jpg" onerror="this.src='https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?auto=format&fit=crop&w=400&h=300&q=80'" alt="Caramel Pecan Latte" class="item-img">
+                                <h3>Caramel Pecan Latte</h3><p class="price">₱159</p>
+                            </div>
+                            <div class="flip-card-back">
+                                <h3>Caramel Pecan Latte</h3>
+                                <p class="desc">A warm hug in a cup. A aromatic rich espresso latte flavored with buttery roasted pecans and brown sugar caramel.</p>
+                                <span class="tap-hint">Tap to flip back</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="menu-category">
+                <h3 class="category-title">Sweet Pastries</h3>
+                <div class="items-grid">
+                    <div class="flip-card">
+                        <div class="flip-card-inner">
+                            <div class="flip-card-front">
+                                <img src="https://i.pinimg.com/736x/0f/0f/29/0f0f29ce2bc99e443d91f4c88a420617.jpg" onerror="this.src='https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=400&h=300&q=80'" alt="Croissant" class="item-img">
+                                <h3>Croissant</h3><p class="price">₱119</p>
+                            </div>
+                            <div class="flip-card-back">
+                                <h3>Croissant</h3>
+                                <p class="desc">An authentic French-style pastry baked fresh with layered laminations of rich French butter for flaky perfection.</p>
+                                <span class="tap-hint">Tap to flip back</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="flip-card">
+                        <div class="flip-card-inner">
+                            <div class="flip-card-front">
+                                <img src="https://i.pinimg.com/736x/66/0c/34/660c346f6cdd4cd4e4c5509243f119c1.jpg" onerror="this.src='https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=400&h=300&q=80'" alt="Cinnamon Roll" class="item-img">
+                                <h3>Cinnamon Roll</h3><p class="price">₱119</p>
+                            </div>
+                            <div class="flip-card-back">
+                                <h3>Cinnamon Roll</h3>
+                                <p class="desc">Soft, warm yeast dough rolled inside with aromatic brown sugar cinnamon margins, heavily glazed with sweet cream cheese frosting.</p>
+                                <span class="tap-hint">Tap to flip back</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="flip-card">
+                        <div class="flip-card-inner">
+                            <div class="flip-card-front">
+                                <img src="https://i.pinimg.com/736x/85/37/9a/85379a48b148eca9e6b2214731a9bde7.jpg" onerror="this.src='https://images.unsplash.com/photo-1499636136210-6f4ee915583e?auto=format&fit=crop&w=400&h=300&q=80'" alt="Cookie" class="item-img">
+                                <h3>Cookie</h3><p class="price">₱79</p>
+                            </div>
+                            <div class="flip-card-back">
+                                <h3>Cookie</h3>
+                                <p class="desc">Our crowd-favorite chocolate chip cookie—crisp golden edges outside with a soft, chewy, gooey molten chocolate center core.</p>
+                                <span class="tap-hint">Tap to flip back</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="flip-card">
+                        <div class="flip-card-inner">
+                            <div class="flip-card-front">
+                                <img src="https://i.pinimg.com/1200x/56/2e/df/562edf152b3042d3ea886eebfcdafc8f.jpg" onerror="this.src='https://images.unsplash.com/photo-1606313564200-e75d5e30476c?auto=format&fit=crop&w=400&h=300&q=80'" alt="Brownie" class="item-img">
+                                <h3>Brownie</h3><p class="price">₱109</p>
+                            </div>
+                            <div class="flip-card-back">
+                                <h3>Brownie</h3>
+                                <p class="desc">A dense, super fudgy chocolate slab bar layered with premium Dutch dark cocoa powder chunks and flaky sea salt crystals.</p>
+                                <span class="tap-hint">Tap to flip back</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="flip-card">
+                        <div class="flip-card-inner">
+                            <div class="flip-card-front">
+                                <img src="https://i.pinimg.com/736x/d3/2c/a6/d32ca67be017af00b86d519a5705d54d.jpg" onerror="this.src='https://images.unsplash.com/photo-1614707267537-b85acf00c4b8?auto=format&fit=crop&w=400&h=300&q=80'" alt="Red Velvet Cupcake" class="item-img">
+                                <h3>Red Velvet Cupcake</h3><p class="price">₱139</p>
+                            </div>
+                            <div class="flip-card-back">
+                                <h3>Red Velvet Cupcake</h3>
+                                <p class="desc">A beautiful, moist ruby-red cocoa sponge cake crowned beautifully with a rich pipe of signature tart cream cheese icing lines.</p>
+                                <span class="tap-hint">Tap to flip back</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="flip-card">
+                        <div class="flip-card-inner">
+                            <div class="flip-card-front">
+                                <img src="https://i.pinimg.com/1200x/86/29/20/862920ed4760b3bd6a24714cdb9f553a.jpg" onerror="this.src='https://images.unsplash.com/photo-1541532713592-79a0317b6b77?auto=format&fit=crop&w=400&h=300&q=80'" alt="Chocolate Lava Cake" class="item-img">
+                                <h3>Chocolate Lava Cake</h3><p class="price">₱149</p>
+                            </div>
+                            <div class="flip-card-back">
+                                <h3>Chocolate Lava Cake</h3>
+                                <p class="desc">Served warm. A luxurious rich chocolate cake structure that cracks open to spill out an incredible stream of liquid fudge lava.</p>
+                                <span class="tap-hint">Tap to flip back</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="menu-category">
+                <h3 class="category-title">Savory Pastries</h3>
+                <div class="items-grid">
+                    <div class="flip-card">
+                        <div class="flip-card-inner">
+                            <div class="flip-card-front">
+                                <img src="https://i.pinimg.com/736x/c8/5a/90/c85a90fc81b7dfb3ddd5c165b20b5b90.jpg" onerror="this.src='https://images.unsplash.com/photo-1533745848184-3db07256e163?auto=format&fit=crop&w=400&h=300&q=80'" alt="Ham & Cheese Croissant" class="item-img">
+                                <h3>Ham & Cheese Croissant</h3><p class="price">₱159</p>
+                            </div>
+                            <div class="flip-card-back">
+                                <h3>Ham & Cheese</h3>
+                                <p class="desc">Our flaky butter croissant stuffed tightly with premium smoked forest ham folds and melted sharp Cheddar cheese sheets.</p>
+                                <span class="tap-hint">Tap to flip back</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="flip-card">
+                        <div class="flip-card-inner">
+                            <div class="flip-card-front">
+                                <img src="https://i.pinimg.com/736x/7f/79/bb/7f79bb9ac53bf1580850dd054bfd9704.jpg" onerror="this.src='https://images.unsplash.com/photo-1608686207856-001b95cf60ca?auto=format&fit=crop&w=400&h=300&q=80'" alt="Spinach & Cheese Danish" class="item-img">
+                                <h3>Spinach & Cheese Danish</h3><p class="price">₱159</p>
+                            </div>
+                            <div class="flip-card-back">
+                                <h3>Spinach & Cheese</h3>
+                                <p class="desc">Crispy puff pastry square nests filled with savory creamed garden spinach, rich feta cheese bits, and garlic notes.</p>
+                                <span class="tap-hint">Tap to flip back</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="flip-card">
+                        <div class="flip-card-inner">
+                            <div class="flip-card-front">
+                                <img src="https://i.pinimg.com/736x/b5/8d/d7/b58dd7f45b2d3d5a5855e1f692ec6f39.jpg" onerror="this.src='https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=400&h=300&q=80'" alt="Egg & Bacon Tart" class="item-img">
+                                <h3>Egg & Bacon Tart</h3><p class="price">₱139</p>
+                            </div>
+                            <div class="flip-card-back">
+                                <h3>Egg & Bacon Tart</h3>
+                                <p class="desc">A savory shortbread pastry tart crust holding a fluffy baked egg quiche custard core mixed with smoky chopped bacon.</p>
+                                <span class="tap-hint">Tap to flip back</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="flip-card">
+                        <div class="flip-card-inner">
+                            <div class="flip-card-front">
+                                <img src="https://i.pinimg.com/1200x/bf/ac/fa/bfacfaaf5b9d1694cde00d6eec8d9282.jpg" onerror="this.src='https://images.unsplash.com/photo-1619531026007-a6433428ef72?auto=format&fit=crop&w=400&h=300&q=80'" alt="Garlic Cheese Bread" class="item-img">
+                                <h3>Garlic Cheese Bread</h3><p class="price">₱139</p>
+                            </div>
+                            <div class="flip-card-back">
+                                <h3>Garlic Cheese</h3>
+                                <p class="desc">Artisanal soft bread rolls soaked deep in aromatic parsley sweet garlic butter and packed with melted mozzarella strings.</p>
+                                <span class="tap-hint">Tap to flip back</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="menu-category">
+                <h3 class="category-title">Pasta</h3>
+                <div class="items-grid">
+                    <div class="flip-card">
+                        <div class="flip-card-inner">
+                            <div class="flip-card-front">
+                                <img src="https://i.pinimg.com/736x/d5/13/84/d513842a5df920975b0354d8d2df06ea.jpg" onerror="this.src='https://images.unsplash.com/photo-1612874742237-6526221588e3?auto=format&fit=crop&w=400&h=300&q=80'" alt="Carbonara" class="item-img">
+                                <h3>Carbonara</h3><p class="price">₱179</p>
+                            </div>
+                            <div class="flip-card-back">
+                                <h3>Carbonara</h3>
+                                <p class="desc">Al dente spaghetti tossed expertly in a rich velvety egg yolk sauce emulsion with smoky bacon bits and Pecorino cheese.</p>
+                                <span class="tap-hint">Tap to flip back</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="flip-card">
+                        <div class="flip-card-inner">
+                            <div class="flip-card-front">
+                                <img src="https://i.pinimg.com/1200x/8d/1d/50/8d1d5035b85a248cbbf62b93a7edb3eb.jpg" onerror="this.src='https://images.unsplash.com/photo-1645112411341-6c4fd023714a?auto=format&fit=crop&w=400&h=300&q=80'" alt="Chicken Alfredo" class="item-img">
+                                <h3>Chicken Alfredo</h3><p class="price">₱179</p>
+                            </div>
+                            <div class="flip-card-back">
+                                <h3>Chicken Alfredo</h3>
+                                <p class="desc">Fettuccine noodles enrobed thick in a premium rich heavy cream white sauce topped with tender pan-seared chicken breast slices.</p>
+                                <span class="tap-hint">Tap to flip back</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="flip-card">
+                        <div class="flip-card-inner">
+                            <div class="flip-card-front">
+                                <img src="https://i.pinimg.com/1200x/8e/1f/02/8e1f029a4bc38121a11f0df34e954484.jpg" onerror="this.src='https://images.unsplash.com/photo-1551183053-bf91a1d81141?auto=format&fit=crop&w=400&h=300&q=80'" alt="Pesto Pasta" class="item-img">
+                                <h3>Pesto Pasta</h3><p class="price">₱179</p>
+                            </div>
+                            <div class="flip-card-back">
+                                <h3>Pesto Pasta</h3>
+                                <p class="desc">Spaghetti pasta strands tossed in a vibrant herbaceous sauce made from fresh crushed sweet basil leaves, pine nuts, and olive oil.</p>
+                                <span class="tap-hint">Tap to flip back</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="find-us-section" id="find-us">
+        <div class="find-us-container">
+            <h2 class="section-title">Find Us</h2>
+            <div class="location-grid">
+                <div class="location-info-card">
+                    <h3>Visit Our Space</h3>
+                    <p class="address-text">
+                        <i class="fas fa-map-marker-alt"></i> 
+                        Las Piñas City, Metro Manila, Philippines
+                    </p>
+                    <p class="hours-text">
+                        <i class="fas fa-clock"></i> 
+                        Open Daily: 8:00 AM - 10:00 PM
+                    </p>
+                    <p class="phone-text">
+                        <i class="fas fa-mobile-alt"></i> 
+                        <a href="tel:09939968713" style="color: inherit; text-decoration: none; font-weight: 600;">0993 996 8713</a>
+                    </p>
+                    <a href="https://maps.app.goo.gl/vjvKfnboziJeodYx5" target="_blank" rel="noopener noreferrer" class="btn btn-outline map-redirect-btn">
+                        <i class="fas fa-directions"></i> OPEN IN GOOGLE MAPS
+                    </a>
+                </div>
+                <div class="map-wrapper">
+                    <iframe 
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3863.3429380629734!2d120.9850125!3d14.4646736!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3397ce3286f3b063%3A0xe1fc25f6e16c9dc8!2sLas%20Pi%C3%B1as%2C%20Metro%20Manila!5e0!3m2!1sen!2sph!4v1716800000000!5m2!1sen!2sph" 
+                        width="100%" 
+                        height="100%" 
+                        style="border:0;" 
+                        allowfullscreen="" 
+                        loading="lazy" 
+                        referrerpolicy="no-referrer-when-downgrade">
+                    </iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="reviews-section" id="reviews-section">
+        <div class="reviews-container">
+            <h2 class="section-title">Customer Reviews</h2>
+            <div class="reviews-grid" id="reviews-display-area">
+                
+                <div class="review-card">
+                    <div class="review-stars">★★★★★</div>
+                    <p class="review-text">"Ceramia Commons is such a relaxing and aesthetic coffee shop. I really love the minimalist vibe of the café, and the menu has so many delicious choices. The Caramel Macchiato and Chocolate Lava Cake sound like the perfect combo for coffee lovers!"</p>
+                    <p class="review-author">- Ashley Dela Cruz</p>
+                </div>
+
+                <div class="review-card">
+                    <div class="review-stars">★★★★★</div>
+                    <p class="review-text">"What I like most about Ceramia Commons is the variety of drinks and pastries. From frappes to teas and savory pastries, there's something for everyone. The concept feels modern and Instagram-worthy."</p>
+                    <p class="review-author">- Samantha Lopez</p>
+                </div>
+
+                <div class="review-card">
+                    <div class="review-stars">★★★★★</div>
+                    <p class="review-text">"The menu is simple but very attractive. The pastries like the Cinnamon Roll and Red Velvet Cupcake sound delicious. I can already imagine how good they would pair with a hot latte or cappuccino."</p>
+                    <p class="review-author">- Angela Mendoza</p>
+                </div>
+
+                <div class="review-card">
+                    <div class="review-stars">★★★★☆</div>
+                    <p class="review-text">"I like the variety of coffee, pastries, and pasta on the menu. The overall concept feels premium and cozy. It would be even better if there were more meal options for customers who want heavier food."</p>
+                    <p class="review-author">- Alyssa Torres</p>
+                </div>
+
+                <div class="review-card">
+                    <div class="review-stars">★★★★☆</div>
+                    <p class="review-text">"The menu descriptions are detailed and easy to understand. The café has a clean and aesthetic vibe, but adding combo meals or best-seller recommendations could help customers decide faster."</p>
+                    <p class="review-author">- Nathaniel Cruz</p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <div class="review-modal-overlay" id="reviewModal">
+        <div class="review-modal-box">
+            <span class="close-modal-btn" id="closeModal">×</span>
+            <h3>Share Your Experience</h3>
+            <form id="reviewForm">
+                <input type="text" id="reviewerName" placeholder="Your Name" required>
+                
+                <div class="star-rating-input">
+                    <span class="star-label">Your Rating:</span>
+                    <div class="stars-selectors">
+                        <i class="fas fa-star input-star" data-rating="1"></i>
+                        <i class="fas fa-star input-star" data-rating="2"></i>
+                        <i class="fas fa-star input-star" data-rating="3"></i>
+                        <i class="fas fa-star input-star" data-rating="4"></i>
+                        <i class="fas fa-star input-star" data-rating="5"></i>
+                    </div>
+                </div>
+
+                <textarea id="reviewerText" rows="4" placeholder="Write your honest review here..." required></textarea>
+                <button type="submit" class="btn btn-solid">SUBMIT REVIEW</button>
+            </form>
+        </div>
+    </div>
+
+    <footer>
+        <div class="footer-container">
+            <div class="footer-links">
+                <a href="#home">HOME</a> | 
+                <a href="#about">ABOUT</a> | 
+                <a href="#menu">MENU</a> | 
+                <a href="#find-us">FIND US</a> | 
+                <a href="#reviews-section">REVIEWS</a>
+            </div>
+            <div class="footer-socials">
+                <a href="https://www.facebook.com/profile.php?id=61590453657212&mibextid=wwXIfr" target="_blank" rel="noopener noreferrer"><i class="fab fa-facebook-f"></i></a>
+                <a href="https://www.instagram.com/ceramiacommons" target="_blank" rel="noopener noreferrer"><i class="fab fa-instagram"></i></a>
+            </div>
+            <p class="copyright">© 2026 Ceramia Commons. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        const modal = document.getElementById('reviewModal');
+        const openBtn = document.getElementById('open-review-btn');
+        const heroBtn = document.getElementById('hero-review-btn');
+        const closeBtn = document.getElementById('closeModal');
+        const form = document.getElementById('reviewForm');
+        const displayArea = document.getElementById('reviews-display-area');
+        const inputStars = document.querySelectorAll('.input-star');
+        
+        let selectedRating = 5;
+
+        function openModal(e) {
+            e.preventDefault();
+            resetStars(); 
+            modal.classList.add('active');
+        }
+        function closeModal() {
+            modal.classList.remove('active');
+        }
+
+        openBtn.addEventListener('click', openModal);
+        heroBtn.addEventListener('click', openModal);
+        closeBtn.addEventListener('click', closeModal);
+        window.addEventListener('click', (e) => { if (e.target === modal) closeModal(); });
+
+        inputStars.forEach(star => {
+            star.addEventListener('click', function() {
+                selectedRating = parseInt(this.getAttribute('data-rating'));
+                updateStarsDisplay(selectedRating);
+            });
+        });
+
+        function updateStarsDisplay(rating) {
+            inputStars.forEach(star => {
+                const starValue = parseInt(star.getAttribute('data-rating'));
+                if (starValue <= rating) {
+                    star.classList.add('selected');
+                } else {
+                    star.classList.remove('selected');
+                }
+            });
+        }
+
+        function resetStars() {
+            selectedRating = 5;
+            updateStarsDisplay(5);
+        }
+
+        form.addEventListener('submit', (e) => {
+            e.preventDefault();
+            
+            const name = document.getElementById('reviewerName').value;
+            const text = document.getElementById('reviewerText').value;
+            const starString = '★'.repeat(selectedRating) + '☆'.repeat(5 - selectedRating);
+
+            const newCard = document.createElement('div');
+            newCard.className = 'review-card newly-added';
+            newCard.innerHTML = `
+                <div class="review-stars">${starString}</div>
+                <p class="review-text">"${text}"</p>
+                <p class="review-author">- ${name}</p>
+            `;
+
+            displayArea.insertBefore(newCard, displayArea.firstChild);
+            form.reset();
+            closeModal();
+            document.getElementById('reviews-section').scrollIntoView({ behavior: 'smooth' });
+        });
+
+        document.querySelectorAll('.flip-card').forEach(card => {
+            card.addEventListener('click', function() {
+                this.classList.toggle('flipped');
+            });
+        });
+    </script>
+</body>
+</html>
